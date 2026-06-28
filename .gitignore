@@ -1,0 +1,46 @@
+# Temporary files
+*.tmp
+*.rst
+*.out
+*.csv
+
+# Generated output files
+washrot_phase0_0000.rad
+washrot_phase0_0001.rad
+washrot_phase0_0000.out
+washrot_phase0_0001.out
+washrot_phase0T01
+washrot_phase0T01.csv
+qa_test_*.rad
+qa_test_*.out
+fort.7
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OMC
+.omc/
+
+# Executable outputs
+washrot_phase0A*
+washrot_phase0T*
+
+# Error/output logs
+eng_err.txt
+eng_out.txt
+starter_err.txt
+starter_out.txt
+starter_stderr.txt
+starter_stdout.txt
+
+# Input gen folder
+input_gen/
+
+# Test folders
+min_test/
+qa_block_test/
+qa_int25_test/
+run/
+geometry/
